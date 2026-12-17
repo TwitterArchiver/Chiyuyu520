@@ -1,0 +1,208 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131588008386392064",
+        "3_2131588008399056897"
+      ]
+    },
+    "author_id": "1904873292366036992",
+    "conversation_id": "2131588022131097880",
+    "created_at": "2026-12-12T03:12:42.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T04:12:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131588022131097880"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/IqspJou8WD",
+          "end": 73,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2131588022131097880/photo/1",
+          "media_key": "3_2131588008386392064",
+          "start": 50,
+          "url": "https://t.co/IqspJou8WD"
+        },
+        {
+          "display_url": "pic.x.com/IqspJou8WD",
+          "end": 73,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2131588022131097880/photo/2",
+          "media_key": "3_2131588008399056897",
+          "start": 50,
+          "url": "https://t.co/IqspJou8WD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131588022131097880",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2131588008386392064"
+      },
+      {
+        "media_key": "3_2131588008399056897"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "由于之前发照片不带水印吃亏了所以以后我发照片就带水印了哈😅\n能不能不要转载我的图片然后说是自己拍的 https://t.co/IqspJou8WD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 941,
+        "media_key": "3_2131588008386392064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZTr__9acAAfkpG.jpg",
+        "width": 1672
+      },
+      {
+        "height": 682,
+        "media_key": "3_2131588008399056897",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZTsAAAbsAEqwjp.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131588008386392064",
+            "3_2131588008399056897"
+          ]
+        },
+        "author_id": "1904873292366036992",
+        "conversation_id": "2131588022131097880",
+        "created_at": "2026-12-12T03:12:42.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T04:12:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131588022131097880"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IqspJou8WD",
+              "end": 73,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2131588022131097880/photo/1",
+              "media_key": "3_2131588008386392064",
+              "start": 50,
+              "url": "https://t.co/IqspJou8WD"
+            },
+            {
+              "display_url": "pic.x.com/IqspJou8WD",
+              "end": 73,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2131588022131097880/photo/2",
+              "media_key": "3_2131588008399056897",
+              "start": 50,
+              "url": "https://t.co/IqspJou8WD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131588022131097880",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131588008386392064"
+          },
+          {
+            "media_key": "3_2131588008399056897"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "由于之前发照片不带水印吃亏了所以以后我发照片就带水印了哈😅\n能不能不要转载我的图片然后说是自己拍的 https://t.co/IqspJou8WD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-26T12:29:26.000Z",
+        "description": "出生日期2010 0907 HRT:2025 0324\n跨过晨昏线，便是永夜 | Cloudflare 八级钳工\n不会回关 只关注朋友 可以私聊询问\n被我屏蔽就是因为你发了我讨厌的内容",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chiyu.rip",
+                "end": 23,
+                "expanded_url": "http://chiyu.rip",
+                "start": 0,
+                "url": "https://t.co/DgTHf1NI95"
+              }
+            ]
+          }
+        },
+        "id": "1904873292366036992",
+        "is_identity_verified": true,
+        "location": "遗书→",
+        "most_recent_tweet_id": "2131588022131097880",
+        "name": "池鱼鱼🍥",
+        "pinned_tweet_id": "2041875597081948669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904873292366036992/1797044692",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130823755140304896/Os9RbF5r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5163,
+          "following_count": 1282,
+          "like_count": 9689,
+          "listed_count": 4,
+          "media_count": 1030,
+          "tweet_count": 2334
+        },
+        "url": "https://t.co/DgTHf1NI95",
+        "username": "Chiyuyu520",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

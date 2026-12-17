@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904873292366036992",
+    "conversation_id": "2132430418045468959",
+    "created_at": "2026-12-14T11:00:04.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T12:00:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132430418045468959"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/chiyuyu520/sta…",
+          "end": 89,
+          "expanded_url": "https://twitter.com/chiyuyu520/status/2132279415698542765",
+          "start": 66,
+          "url": "https://t.co/97hMh7c9rX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132430418045468959",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132279415698542765",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "目前的帖文均为定时发送。真身仅在\n**清醒** 且 **有能力** 的时候上推特看看\n定时会以每3小时发送帖子，目前大概够两三天的 https://t.co/97hMh7c9rX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 900,
+        "media_key": "3_2132065798609137664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZaejDPbcAAW5rv.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904873292366036992",
+        "conversation_id": "2132430418045468959",
+        "created_at": "2026-12-14T11:00:04.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T12:00:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132430418045468959"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/chiyuyu520/sta…",
+              "end": 89,
+              "expanded_url": "https://twitter.com/chiyuyu520/status/2132279415698542765",
+              "start": 66,
+              "url": "https://t.co/97hMh7c9rX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132430418045468959",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132279415698542765",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "目前的帖文均为定时发送。真身仅在\n**清醒** 且 **有能力** 的时候上推特看看\n定时会以每3小时发送帖子，目前大概够两三天的 https://t.co/97hMh7c9rX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132065798609137664"
+          ]
+        },
+        "author_id": "1904873292366036992",
+        "conversation_id": "2132279415698542765",
+        "created_at": "2026-12-14T01:00:03.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T02:00:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132279415698542765"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RuV0AmHkrA",
+              "end": 62,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2132279415698542765/photo/1",
+              "media_key": "3_2132065798609137664",
+              "start": 39,
+              "url": "https://t.co/RuV0AmHkrA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132279415698542765",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132065798609137664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 561,
+          "like_count": 31,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我明白了，老师。\n不过那些没有未来的人呢？\n他们的人生从一开始就被浪费了吗？ https://t.co/RuV0AmHkrA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-26T12:29:26.000Z",
+        "description": "出生日期2010 0907 HRT:2025 0324\n跨过晨昏线，便是永夜 | Cloudflare 八级钳工\n不会回关 只关注朋友 可以私聊询问\n被我屏蔽就是因为你发了我讨厌的内容",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chiyu.rip",
+                "end": 23,
+                "expanded_url": "http://chiyu.rip",
+                "start": 0,
+                "url": "https://t.co/DgTHf1Najx"
+              }
+            ]
+          }
+        },
+        "id": "1904873292366036992",
+        "is_identity_verified": true,
+        "location": "遗书→",
+        "most_recent_tweet_id": "2132430418045468959",
+        "name": "池鱼鱼🍥",
+        "pinned_tweet_id": "2041875597081948669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904873292366036992/1797044692",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132029582794776576/4_xVtBBT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5171,
+          "following_count": 1283,
+          "like_count": 9743,
+          "listed_count": 4,
+          "media_count": 1047,
+          "tweet_count": 2353
+        },
+        "url": "https://t.co/DgTHf1Najx",
+        "username": "Chiyuyu520",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

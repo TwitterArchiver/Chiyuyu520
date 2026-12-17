@@ -1,0 +1,176 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132420217632690176"
+      ]
+    },
+    "author_id": "1904873292366036992",
+    "conversation_id": "2132958892305023264",
+    "created_at": "2026-12-15T22:00:03.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T23:00:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132958892305023264"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/kS21u6ZlxY",
+          "end": 34,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2132958892305023264/photo/1",
+          "media_key": "3_2132420217632690176",
+          "start": 11,
+          "url": "https://t.co/kS21u6ZlxY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132958892305023264",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2132420217632690176"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我们一起去看烟花吧？ https://t.co/kS21u6ZlxY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2132420217632690176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfg48_bkAAAGG1.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132420217632690176"
+          ]
+        },
+        "author_id": "1904873292366036992",
+        "conversation_id": "2132958892305023264",
+        "created_at": "2026-12-15T22:00:03.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T23:00:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132958892305023264"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kS21u6ZlxY",
+              "end": 34,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2132958892305023264/photo/1",
+              "media_key": "3_2132420217632690176",
+              "start": 11,
+              "url": "https://t.co/kS21u6ZlxY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132958892305023264",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132420217632690176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我们一起去看烟花吧？ https://t.co/kS21u6ZlxY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-26T12:29:26.000Z",
+        "description": "出生日期2010 0907 HRT:2025 0324\n跨过晨昏线，便是永夜 | Cloudflare 八级钳工\n不会回关 只关注朋友 可以私聊询问\n被我屏蔽就是因为你发了我讨厌的内容",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chiyu.rip",
+                "end": 23,
+                "expanded_url": "http://chiyu.rip",
+                "start": 0,
+                "url": "https://t.co/DgTHf1Najx"
+              }
+            ]
+          }
+        },
+        "id": "1904873292366036992",
+        "is_identity_verified": true,
+        "location": "遗书→",
+        "most_recent_tweet_id": "2132958892305023264",
+        "name": "池鱼鱼🍥",
+        "pinned_tweet_id": "2132430418045468959",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904873292366036992/1797044692",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132029582794776576/4_xVtBBT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5204,
+          "following_count": 1284,
+          "like_count": 9844,
+          "listed_count": 5,
+          "media_count": 1092,
+          "tweet_count": 2400
+        },
+        "url": "https://t.co/DgTHf1Najx",
+        "username": "Chiyuyu520",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

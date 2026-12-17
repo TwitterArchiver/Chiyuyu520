@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120251626300825600"
+      ]
+    },
+    "author_id": "1904873292366036992",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2120251639684841747",
+    "created_at": "2026-11-10T20:25:57.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T21:25:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120251639684841747"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/35wDXU1k8S",
+          "end": 115,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2120251639684841747/photo/1",
+          "media_key": "3_2120251626300825600",
+          "start": 92,
+          "url": "https://t.co/35wDXU1k8S"
+        },
+        {
+          "display_url": "x.com/chiyuyu520/sta…",
+          "end": 139,
+          "expanded_url": "https://twitter.com/chiyuyu520/status/2120234543194239352",
+          "start": 116,
+          "url": "https://t.co/xTM5xTE60W"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120251639684841747",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120251626300825600"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "很喜欢人民日报的一段话:   不管你有多么喜欢一个人，都不要纠结他能陪你多久，或者能不能走到最后。\n因为我们来这个世界上，朋友也好，爱人也罢，都是上天赐给我们最好的礼物，拥有过就好。\n其实有些人的出现，真的只是为了陪你走过一段短暂又美好的时光，即使哪一天形同陌路，你也要知道，有些散场，真的不必说再见，尽力爱过就好。\n遇见是因为有些债要还，离开时因为还清了，前世不欠今生不见，我大大方方为自己的心动买单，我就要我的人生热烈真诚且坦荡。\n那些发生过的美好的故事，那么辉煌，那么耀眼。\n即使最后故事没有后续，也不要觉得遗憾。\n因为曾经遇到过的刻骨铭心的人，发生过的熠熠生辉的事，终会在你觉得难熬的时候，兀自闪耀，照亮你前行的路。\n不是每个问题都有答案，不是每件事都能如愿。\n所以没关系，只是不顺路了而已，以后我们都会光芒万丈。\n如果注定要分别，那相遇的意义是什么?\n相遇的意义是，被你改变的那部分的我，代替你永远陪在我身边。\n总有一场相遇，是相互欣赏，共同成长，是隔着茫茫人海，带着温暖奔赴而来，相遇不一定有结局，但一定有意义。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120234543194239352",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "很喜欢人民日报的一段话:   不管你有多么喜欢一个人，都不要纠结他能陪你多久，或者能不能走到最后。\n因为我们来这个世界上，朋友也好，爱人也罢，都是上天赐给我们最好的礼物，拥有过就好。 https://t.co/35wDXU1k8S https://t.co/xTM5xTE60W"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1442,
+        "media_key": "3_2120251626300825600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWylntwa4AA8Ah1.jpg",
+        "width": 1920
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120234530229596160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyWEl7aMAAnLt5.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120234530238033921",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyWEl9a8AE61ne.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120234530984665088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyWEovboAAhvPJ.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120234530980421632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyWEoua4AAfe1T.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120251626300825600"
+          ]
+        },
+        "author_id": "1904873292366036992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120251639684841747",
+        "created_at": "2026-11-10T20:25:57.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T21:25:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120251639684841747"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/35wDXU1k8S",
+              "end": 115,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2120251639684841747/photo/1",
+              "media_key": "3_2120251626300825600",
+              "start": 92,
+              "url": "https://t.co/35wDXU1k8S"
+            },
+            {
+              "display_url": "x.com/chiyuyu520/sta…",
+              "end": 139,
+              "expanded_url": "https://twitter.com/chiyuyu520/status/2120234543194239352",
+              "start": 116,
+              "url": "https://t.co/xTM5xTE60W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120251639684841747",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120251626300825600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "很喜欢人民日报的一段话:   不管你有多么喜欢一个人，都不要纠结他能陪你多久，或者能不能走到最后。\n因为我们来这个世界上，朋友也好，爱人也罢，都是上天赐给我们最好的礼物，拥有过就好。\n其实有些人的出现，真的只是为了陪你走过一段短暂又美好的时光，即使哪一天形同陌路，你也要知道，有些散场，真的不必说再见，尽力爱过就好。\n遇见是因为有些债要还，离开时因为还清了，前世不欠今生不见，我大大方方为自己的心动买单，我就要我的人生热烈真诚且坦荡。\n那些发生过的美好的故事，那么辉煌，那么耀眼。\n即使最后故事没有后续，也不要觉得遗憾。\n因为曾经遇到过的刻骨铭心的人，发生过的熠熠生辉的事，终会在你觉得难熬的时候，兀自闪耀，照亮你前行的路。\n不是每个问题都有答案，不是每件事都能如愿。\n所以没关系，只是不顺路了而已，以后我们都会光芒万丈。\n如果注定要分别，那相遇的意义是什么?\n相遇的意义是，被你改变的那部分的我，代替你永远陪在我身边。\n总有一场相遇，是相互欣赏，共同成长，是隔着茫茫人海，带着温暖奔赴而来，相遇不一定有结局，但一定有意义。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120234543194239352",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "很喜欢人民日报的一段话:   不管你有多么喜欢一个人，都不要纠结他能陪你多久，或者能不能走到最后。\n因为我们来这个世界上，朋友也好，爱人也罢，都是上天赐给我们最好的礼物，拥有过就好。 https://t.co/35wDXU1k8S https://t.co/xTM5xTE60W"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120234530229596160",
+            "3_2120234530238033921",
+            "3_2120234530984665088",
+            "3_2120234530980421632"
+          ]
+        },
+        "author_id": "1904873292366036992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120234543194239352",
+        "created_at": "2026-11-10T19:18:01.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T20:18:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120234543194239352"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CpqXDp5swV",
+              "end": 149,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2120234543194239352/photo/1",
+              "media_key": "3_2120234530229596160",
+              "start": 126,
+              "url": "https://t.co/CpqXDp5swV"
+            },
+            {
+              "display_url": "pic.x.com/CpqXDp5swV",
+              "end": 149,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2120234543194239352/photo/1",
+              "media_key": "3_2120234530238033921",
+              "start": 126,
+              "url": "https://t.co/CpqXDp5swV"
+            },
+            {
+              "display_url": "pic.x.com/CpqXDp5swV",
+              "end": 149,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2120234543194239352/photo/1",
+              "media_key": "3_2120234530984665088",
+              "start": 126,
+              "url": "https://t.co/CpqXDp5swV"
+            },
+            {
+              "display_url": "pic.x.com/CpqXDp5swV",
+              "end": 149,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2120234543194239352/photo/1",
+              "media_key": "3_2120234530980421632",
+              "start": 126,
+              "url": "https://t.co/CpqXDp5swV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120234543194239352",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120234530229596160"
+          },
+          {
+            "media_key": "3_2120234530238033921"
+          },
+          {
+            "media_key": "3_2120234530984665088"
+          },
+          {
+            "media_key": "3_2120234530980421632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "最近看了大麦哥的播客，我终于明白，或许有时候放手并不是一种失去，甚至或许放手我们才会遇到那个真正同频的人，不需要妥协，不需要迁就，我们都能够在做自己的过程中，彼此相爱，共同成长。\n\n以前我很讨厌听到“我们不合适”这句话。\n总觉得它像一个很敷衍的借口。\n\n既然喜欢，为什么不能磨合？既然舍不得，为什么不能再努力一点？两个人既然彼此相爱，为什么不能继续在一起？\n\n曾经很相信一句话：只要两个人足够爱，就没有解决不了的问题。\n\n后来我才知道，有些问题确实能解决，但解决它需要一个人长期违背自己。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 110,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "最近看了大麦哥的播客，我终于明白，或许有时候放手并不是一种失去，甚至或许放手我们才会遇到那个真正同频的人，不需要妥协，不需要迁就，我们都能够在做自己的过程中，彼此相爱，共同成长。\n\n以前我很讨厌听到“我们不合适”这句话。\n总觉得它像一个很敷衍的借口。 https://t.co/CpqXDp5swV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-26T12:29:26.000Z",
+        "description": "出生日期2010 0907 HRT:2025 0324\n跨过晨昏线，便是永夜 | Cloudflare 八级钳工\n不会回关 只关注朋友 可以私聊询问\n被我屏蔽就是因为你发了我讨厌的内容",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chiyu.rip",
+                "end": 23,
+                "expanded_url": "http://chiyu.rip",
+                "start": 0,
+                "url": "https://t.co/DgTHf1NI95"
+              }
+            ]
+          }
+        },
+        "id": "1904873292366036992",
+        "is_identity_verified": true,
+        "location": "遗书→",
+        "most_recent_tweet_id": "2120251639684841747",
+        "name": "池鱼鱼🍥",
+        "pinned_tweet_id": "2041875597081948669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904873292366036992/1758340055",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116031970031595520/BwCqoIMo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5153,
+          "following_count": 1299,
+          "like_count": 9432,
+          "listed_count": 5,
+          "media_count": 959,
+          "tweet_count": 2248
+        },
+        "url": "https://t.co/DgTHf1NI95",
+        "username": "Chiyuyu520",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

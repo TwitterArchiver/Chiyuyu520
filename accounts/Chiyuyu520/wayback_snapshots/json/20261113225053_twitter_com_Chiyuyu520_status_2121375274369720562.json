@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904873292366036992",
+    "conversation_id": "2121375274369720562",
+    "created_at": "2026-11-13T22:50:53.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T23:50:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121375274369720562"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/khika2024_2nd/…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/khika2024_2nd/status/2121033471351214241",
+          "start": 8,
+          "url": "https://t.co/COYviUkUWK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121375274369720562",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121033471351214241",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "谢谢你陪我玩呀 https://t.co/COYviUkUWK"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904873292366036992",
+        "conversation_id": "2121375274369720562",
+        "created_at": "2026-11-13T22:50:53.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T23:50:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121375274369720562"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/khika2024_2nd/…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/khika2024_2nd/status/2121033471351214241",
+              "start": 8,
+              "url": "https://t.co/COYviUkUWK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121375274369720562",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121033471351214241",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "谢谢你陪我玩呀 https://t.co/COYviUkUWK"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2055646358313611264",
+        "conversation_id": "2121033471351214241",
+        "created_at": "2026-11-13T00:12:41.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T01:12:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121033471351214241"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121033471351214241",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 76,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "池鱼鱼真的是个很好的人，我的卡包丢了她很负责帮我寻找，很感谢她，我的卡包在几天前已经成功取回了，非常感谢鱼鱼有很多重要的银行卡和交通卡\n谢谢泥喵 鱼鱼"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-26T12:29:26.000Z",
+        "description": "出生日期2010 0907 HRT:2025 0324\n跨过晨昏线，便是永夜 | Cloudflare 八级钳工\n不会回关 只关注朋友 可以私聊询问\n被我屏蔽就是因为你发了我讨厌的内容",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chiyu.rip",
+                "end": 23,
+                "expanded_url": "http://chiyu.rip",
+                "start": 0,
+                "url": "https://t.co/DgTHf1NI95"
+              }
+            ]
+          }
+        },
+        "id": "1904873292366036992",
+        "is_identity_verified": true,
+        "location": "遗书→",
+        "most_recent_tweet_id": "2121375274369720562",
+        "name": "池鱼鱼🍥",
+        "pinned_tweet_id": "2041875597081948669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904873292366036992/1758340055",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116031970031595520/BwCqoIMo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5156,
+          "following_count": 1298,
+          "like_count": 9467,
+          "listed_count": 5,
+          "media_count": 970,
+          "tweet_count": 2261
+        },
+        "url": "https://t.co/DgTHf1NI95",
+        "username": "Chiyuyu520",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-16T13:48:41.000Z",
+        "description": "BD-II (Dep/Mixed/RC/Mel) + AnxD + OCD (mild) + Neuralgia (mild)\n苏州/09/MTF🏳️‍⚧️ \nBirth.2009.10.05 \nGAHT.2026.5.11 \n因共鸣而聚，为热爱而行，以初心长守 \n二代目(大悲)互关寻回中",
+        "id": "2055646358313611264",
+        "is_identity_verified": false,
+        "location": "The People's Republic of China",
+        "most_recent_tweet_id": "2121156537179889677",
+        "name": "KuroHikari.",
+        "pinned_tweet_id": "2112048176480088367",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2055646358313611264/1791798019",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109513664986562560/Ydyzrxfg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 100,
+          "like_count": 1542,
+          "listed_count": 0,
+          "media_count": 73,
+          "tweet_count": 1219
+        },
+        "url": "",
+        "username": "KHika2024_2nd",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125269930136547328",
+        "3_2125269930732044291",
+        "3_2125269930178396163",
+        "3_2125269930723696640"
+      ]
+    },
+    "author_id": "1904873292366036992",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2125269950340485352",
+    "created_at": "2026-11-24T16:46:56.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T17:46:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125269950340485352"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/He5OOjfSV7",
+          "end": 82,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2125269950340485352/photo/1",
+          "media_key": "3_2125269930136547328",
+          "start": 59,
+          "url": "https://t.co/He5OOjfSV7"
+        },
+        {
+          "display_url": "pic.x.com/He5OOjfSV7",
+          "end": 82,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2125269950340485352/photo/2",
+          "media_key": "3_2125269930732044291",
+          "start": 59,
+          "url": "https://t.co/He5OOjfSV7"
+        },
+        {
+          "display_url": "pic.x.com/He5OOjfSV7",
+          "end": 82,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2125269950340485352/photo/3",
+          "media_key": "3_2125269930178396163",
+          "start": 59,
+          "url": "https://t.co/He5OOjfSV7"
+        },
+        {
+          "display_url": "pic.x.com/He5OOjfSV7",
+          "end": 82,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2125269950340485352/photo/4",
+          "media_key": "3_2125269930723696640",
+          "start": 59,
+          "url": "https://t.co/He5OOjfSV7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125269950340485352",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125269930136547328"
+      },
+      {
+        "media_key": "3_2125269930732044291"
+      },
+      {
+        "media_key": "3_2125269930178396163"
+      },
+      {
+        "media_key": "3_2125269930723696640"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "海底捞！免单！\n那个经理看我经常来这顿直接他请了！\n我不用付一分钱！海底捞最棒了！\n免单 371！还有特调鸡尾酒喝😋 https://t.co/He5OOjfSV7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2125269930136547328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX55vcWbsAAFzdy.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125269930732044291",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX55vekaQAMOulX.jpg",
+        "width": 1536
+      },
+      {
+        "height": 496,
+        "media_key": "3_2125269930178396163",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX55vcgaQAMdIen.jpg",
+        "width": 416
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125269930723696640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX55veia4AA7eXV.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125269930136547328",
+            "3_2125269930732044291",
+            "3_2125269930178396163",
+            "3_2125269930723696640"
+          ]
+        },
+        "author_id": "1904873292366036992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125269950340485352",
+        "created_at": "2026-11-24T16:46:56.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T17:46:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125269950340485352"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/He5OOjfSV7",
+              "end": 82,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2125269950340485352/photo/1",
+              "media_key": "3_2125269930136547328",
+              "start": 59,
+              "url": "https://t.co/He5OOjfSV7"
+            },
+            {
+              "display_url": "pic.x.com/He5OOjfSV7",
+              "end": 82,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2125269950340485352/photo/2",
+              "media_key": "3_2125269930732044291",
+              "start": 59,
+              "url": "https://t.co/He5OOjfSV7"
+            },
+            {
+              "display_url": "pic.x.com/He5OOjfSV7",
+              "end": 82,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2125269950340485352/photo/3",
+              "media_key": "3_2125269930178396163",
+              "start": 59,
+              "url": "https://t.co/He5OOjfSV7"
+            },
+            {
+              "display_url": "pic.x.com/He5OOjfSV7",
+              "end": 82,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2125269950340485352/photo/4",
+              "media_key": "3_2125269930723696640",
+              "start": 59,
+              "url": "https://t.co/He5OOjfSV7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125269950340485352",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125269930136547328"
+          },
+          {
+            "media_key": "3_2125269930732044291"
+          },
+          {
+            "media_key": "3_2125269930178396163"
+          },
+          {
+            "media_key": "3_2125269930723696640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "海底捞！免单！\n那个经理看我经常来这顿直接他请了！\n我不用付一分钱！海底捞最棒了！\n免单 371！还有特调鸡尾酒喝😋 https://t.co/He5OOjfSV7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-26T12:29:26.000Z",
+        "description": "出生日期2010 0907 HRT:2025 0324\n跨过晨昏线，便是永夜 | Cloudflare 八级钳工\n不会回关 只关注朋友 可以私聊询问\n被我屏蔽就是因为你发了我讨厌的内容",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chiyu.rip",
+                "end": 23,
+                "expanded_url": "http://chiyu.rip",
+                "start": 0,
+                "url": "https://t.co/DgTHf1NI95"
+              }
+            ]
+          }
+        },
+        "id": "1904873292366036992",
+        "is_identity_verified": true,
+        "location": "遗书→",
+        "most_recent_tweet_id": "2125269950340485352",
+        "name": "池鱼鱼🍥",
+        "pinned_tweet_id": "2041875597081948669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904873292366036992/1758340055",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116031970031595520/BwCqoIMo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5163,
+          "following_count": 1294,
+          "like_count": 9591,
+          "listed_count": 5,
+          "media_count": 996,
+          "tweet_count": 2294
+        },
+        "url": "https://t.co/DgTHf1NI95",
+        "username": "Chiyuyu520",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

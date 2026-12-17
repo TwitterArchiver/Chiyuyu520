@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904873292366036992",
+    "conversation_id": "2111787609802637744",
+    "created_at": "2026-10-18T12:59:17.000Z",
+    "display_text_range": [
+      20,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T13:59:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111804307666567540"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2052994018490118144",
+          "start": 0,
+          "username": "dzlwi"
+        },
+        {
+          "end": 19,
+          "id": "2091101910791081984",
+          "start": 7,
+          "username": "yuyanyukymn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111804307666567540",
+    "in_reply_to_user_id": "2052994018490118144",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111799869044379735",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dzlwi @yuyanyukymn 貌似国内卡没办法转账美元之类的 只开这个也可以 我中信没开银联"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904873292366036992",
+        "conversation_id": "2111787609802637744",
+        "created_at": "2026-10-18T12:59:17.000Z",
+        "display_text_range": [
+          20,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T13:59:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111804307666567540"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2052994018490118144",
+              "start": 0,
+              "username": "dzlwi"
+            },
+            {
+              "end": 19,
+              "id": "2091101910791081984",
+              "start": 7,
+              "username": "yuyanyukymn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111804307666567540",
+        "in_reply_to_user_id": "2052994018490118144",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111799869044379735",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dzlwi @yuyanyukymn 貌似国内卡没办法转账美元之类的 只开这个也可以 我中信没开银联"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2052994018490118144",
+        "conversation_id": "2111787609802637744",
+        "created_at": "2026-10-18T12:41:38.000Z",
+        "display_text_range": [
+          25,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T13:41:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111799869044379735"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2091101910791081984",
+              "start": 0,
+              "username": "yuyanyukymn"
+            },
+            {
+              "end": 24,
+              "id": "1904873292366036992",
+              "start": 13,
+              "username": "Chiyuyu520"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111799869044379735",
+        "in_reply_to_user_id": "2091101910791081984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111796195563897140",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuyanyukymn @Chiyuyu520 那么需要另开一个银联卡吗……听说这个是纯外币卡，如果我有其他国际付款方式，可以直接只开这个吗\n对了，谢谢您(இωஇ )"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-26T12:29:26.000Z",
+        "description": "出生日期2010 0907 HRT:2025 0324\n跨过晨昏线，便是永夜 | Cloudflare 八级钳工\n不会回关 只关注朋友 可以私聊询问\n被我屏蔽就是因为你发了我讨厌的内容",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chiyu.rip",
+                "end": 23,
+                "expanded_url": "http://chiyu.rip",
+                "start": 0,
+                "url": "https://t.co/DgTHf1NI95"
+              }
+            ]
+          }
+        },
+        "id": "1904873292366036992",
+        "is_identity_verified": true,
+        "location": "遗书→",
+        "most_recent_tweet_id": "2111804307666567540",
+        "name": "池鱼鱼🍥",
+        "pinned_tweet_id": "2041875597081948669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904873292366036992/1758340055",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1966428664674873344/UPFjBexp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5053,
+          "following_count": 1305,
+          "like_count": 9091,
+          "listed_count": 5,
+          "media_count": 886,
+          "tweet_count": 2158
+        },
+        "url": "https://t.co/DgTHf1NI95",
+        "username": "Chiyuyu520",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-09T06:08:29.000Z",
+        "description": "Student of HIT/dzlwfq@gmail.com/\nAll welcome…But no illegal content,please./Accept PM on telegram（dzlwi）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/dzlwi",
+                "end": 23,
+                "expanded_url": "http://t.me/dzlwi",
+                "start": 0,
+                "url": "https://t.co/Kv9yxiVWuS"
+              }
+            ]
+          }
+        },
+        "id": "2052994018490118144",
+        "is_identity_verified": false,
+        "location": "Harbin，China",
+        "most_recent_tweet_id": "2111799869044379735",
+        "name": "冬之泪（windy-wind）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052994018490118144/1778767228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092228739925159936/L0Rtjxrs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40,
+          "following_count": 127,
+          "like_count": 2866,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 678
+        },
+        "url": "https://t.co/Kv9yxiVWuS",
+        "username": "dzlwi",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-22T09:56:49.000Z",
+        "description": "",
+        "id": "2091101910791081984",
+        "is_identity_verified": false,
+        "location": "南京",
+        "most_recent_tweet_id": "2111796195563897140",
+        "name": "yuyanyu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2091101910791081984/1787552872",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102945096622608384/Yyuq7dHZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 72,
+          "following_count": 574,
+          "like_count": 64,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 29
+        },
+        "url": "",
+        "username": "yuyanyukymn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

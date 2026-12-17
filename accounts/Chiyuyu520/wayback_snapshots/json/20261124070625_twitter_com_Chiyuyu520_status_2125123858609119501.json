@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125123842192584704"
+      ]
+    },
+    "author_id": "1904873292366036992",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2125123858609119501",
+    "created_at": "2026-11-24T07:06:25.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T08:06:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125123858609119501"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/qA1XHDBYta",
+          "end": 27,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2125123858609119501/photo/1",
+          "media_key": "3_2125123842192584704",
+          "start": 4,
+          "url": "https://t.co/qA1XHDBYta"
+        },
+        {
+          "display_url": "x.com/drill019/statu…",
+          "end": 51,
+          "expanded_url": "https://twitter.com/drill019/status/2125007367565951398",
+          "start": 28,
+          "url": "https://t.co/WUGU6Vas5E"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125123858609119501",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125123842192584704"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125007367565951398",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "气笑了 https://t.co/qA1XHDBYta https://t.co/WUGU6Vas5E"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125123842192584704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX304AWaMAAXjCc.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125007359571640320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX2K70xbwAABC_m.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125123842192584704"
+          ]
+        },
+        "author_id": "1904873292366036992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125123858609119501",
+        "created_at": "2026-11-24T07:06:25.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T08:06:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125123858609119501"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qA1XHDBYta",
+              "end": 27,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2125123858609119501/photo/1",
+              "media_key": "3_2125123842192584704",
+              "start": 4,
+              "url": "https://t.co/qA1XHDBYta"
+            },
+            {
+              "display_url": "x.com/drill019/statu…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/drill019/status/2125007367565951398",
+              "start": 28,
+              "url": "https://t.co/WUGU6Vas5E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125123858609119501",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125123842192584704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125007367565951398",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "气笑了 https://t.co/qA1XHDBYta https://t.co/WUGU6Vas5E"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125007359571640320"
+          ]
+        },
+        "author_id": "1647229461769891842",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125007367565951398",
+        "created_at": "2026-11-23T23:23:31.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T00:23:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125007367565951398"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PJfGzp5TjU",
+              "end": 23,
+              "expanded_url": "https://x.com/DrilL019/status/2125007367565951398/photo/1",
+              "media_key": "3_2125007359571640320",
+              "start": 0,
+              "url": "https://t.co/PJfGzp5TjU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125007367565951398",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2125007359571640320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 251,
+          "like_count": 14,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "https://t.co/PJfGzp5TjU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-26T12:29:26.000Z",
+        "description": "出生日期2010 0907 HRT:2025 0324\n跨过晨昏线，便是永夜 | Cloudflare 八级钳工\n不会回关 只关注朋友 可以私聊询问\n被我屏蔽就是因为你发了我讨厌的内容",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chiyu.rip",
+                "end": 23,
+                "expanded_url": "http://chiyu.rip",
+                "start": 0,
+                "url": "https://t.co/DgTHf1NI95"
+              }
+            ]
+          }
+        },
+        "id": "1904873292366036992",
+        "is_identity_verified": true,
+        "location": "遗书→",
+        "most_recent_tweet_id": "2125123858609119501",
+        "name": "池鱼鱼🍥",
+        "pinned_tweet_id": "2041875597081948669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904873292366036992/1758340055",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116031970031595520/BwCqoIMo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5163,
+          "following_count": 1294,
+          "like_count": 9582,
+          "listed_count": 5,
+          "media_count": 993,
+          "tweet_count": 2291
+        },
+        "url": "https://t.co/DgTHf1NI95",
+        "username": "Chiyuyu520",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-15T13:25:23.000Z",
+        "description": "将这片漆黑而苦难的土地用作最好的板材 在上面凿出黑白的世界吧\n\n小号@Noakatsuki1314",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 34,
+                "username": "Noakatsuki1314"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/drill019",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/drill019",
+                "start": 0,
+                "url": "https://t.co/2G0EsDBXiS"
+              }
+            ]
+          }
+        },
+        "id": "1647229461769891842",
+        "is_identity_verified": false,
+        "location": "请给我钱🥺➡️",
+        "most_recent_tweet_id": "2125102001713533333",
+        "name": "DrilL019",
+        "pinned_tweet_id": "2113277549052825709",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1647229461769891842/1784018836",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011804418208063488/uOZ4kFzh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 914,
+          "following_count": 1549,
+          "like_count": 37390,
+          "listed_count": 1,
+          "media_count": 1357,
+          "tweet_count": 8636
+        },
+        "url": "https://t.co/2G0EsDBXiS",
+        "username": "DrilL019",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

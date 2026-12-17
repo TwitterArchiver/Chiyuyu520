@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125140392580657152"
+      ]
+    },
+    "author_id": "1904873292366036992",
+    "conversation_id": "2125140408946823205",
+    "created_at": "2026-11-24T08:12:11.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T09:12:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125140408946823205"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/a46lkRSAJp",
+          "end": 162,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2125140408946823205/photo/1",
+          "media_key": "3_2125140392580657152",
+          "start": 139,
+          "url": "https://t.co/a46lkRSAJp"
+        },
+        {
+          "display_url": "x.com/chiyuyu520/sta…",
+          "end": 186,
+          "expanded_url": "https://twitter.com/chiyuyu520/status/2124757986262626669",
+          "start": 163,
+          "url": "https://t.co/KGVbdnrPGV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125140408946823205",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125140392580657152"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124757986262626669",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "教程来了\n在开卡之前先要做一个前置步骤：网点有你需要的卡，如果没有就先去约一张\n等到你正式开卡的时候，直接跟柜员说我需要超限持卡，拒绝销卡处理\n这时候柜员开卡会弹boc的远授，写情况说明如果没有问题，这张卡就开下来了\n不要刁难柜员，他们只是打工的，也别超限太多，容易给自己惹事 https://t.co/a46lkRSAJp https://t.co/KGVbdnrPGV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125140392580657152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4D7XWasAAE-fC.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2124757971582513152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyoHiHa8AAhNSa.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124757972471701504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyoHlba4AALOos.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124757971574112256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyoHiFawAAFh7m.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124757972471681024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyoHlbakAAoUDe.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125140392580657152"
+          ]
+        },
+        "author_id": "1904873292366036992",
+        "conversation_id": "2125140408946823205",
+        "created_at": "2026-11-24T08:12:11.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T09:12:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125140408946823205"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/a46lkRSAJp",
+              "end": 162,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2125140408946823205/photo/1",
+              "media_key": "3_2125140392580657152",
+              "start": 139,
+              "url": "https://t.co/a46lkRSAJp"
+            },
+            {
+              "display_url": "x.com/chiyuyu520/sta…",
+              "end": 186,
+              "expanded_url": "https://twitter.com/chiyuyu520/status/2124757986262626669",
+              "start": 163,
+              "url": "https://t.co/KGVbdnrPGV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125140408946823205",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125140392580657152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124757986262626669",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "教程来了\n在开卡之前先要做一个前置步骤：网点有你需要的卡，如果没有就先去约一张\n等到你正式开卡的时候，直接跟柜员说我需要超限持卡，拒绝销卡处理\n这时候柜员开卡会弹boc的远授，写情况说明如果没有问题，这张卡就开下来了\n不要刁难柜员，他们只是打工的，也别超限太多，容易给自己惹事 https://t.co/a46lkRSAJp https://t.co/KGVbdnrPGV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124757971582513152",
+            "3_2124757972471701504",
+            "3_2124757971574112256",
+            "3_2124757972471681024"
+          ]
+        },
+        "author_id": "1904873292366036992",
+        "conversation_id": "2124757986262626669",
+        "created_at": "2026-11-23T06:52:34.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T07:52:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124757986262626669"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AkVCCKqdEt",
+              "end": 103,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2124757986262626669/photo/1",
+              "media_key": "3_2124757971582513152",
+              "start": 80,
+              "url": "https://t.co/AkVCCKqdEt"
+            },
+            {
+              "display_url": "pic.x.com/AkVCCKqdEt",
+              "end": 103,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2124757986262626669/photo/2",
+              "media_key": "3_2124757972471701504",
+              "start": 80,
+              "url": "https://t.co/AkVCCKqdEt"
+            },
+            {
+              "display_url": "pic.x.com/AkVCCKqdEt",
+              "end": 103,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2124757986262626669/photo/3",
+              "media_key": "3_2124757971574112256",
+              "start": 80,
+              "url": "https://t.co/AkVCCKqdEt"
+            },
+            {
+              "display_url": "pic.x.com/AkVCCKqdEt",
+              "end": 103,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2124757986262626669/photo/4",
+              "media_key": "3_2124757972471681024",
+              "start": 80,
+              "url": "https://t.co/AkVCCKqdEt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124757986262626669",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124757971582513152"
+          },
+          {
+            "media_key": "3_2124757972471701504"
+          },
+          {
+            "media_key": "3_2124757971574112256"
+          },
+          {
+            "media_key": "3_2124757972471681024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 47,
+          "impression_count": 11357,
+          "like_count": 99,
+          "quote_count": 2,
+          "reply_count": 19,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "喜欢中国银行的卡却被四张限制卡死？\n为了新卡被迫注销掉想要的卡？\n看我16岁boc直接超限持卡救你一命😋\n想学的扣池老师我喜欢你有空出个教程\n超限持卡：1:是 https://t.co/AkVCCKqdEt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-26T12:29:26.000Z",
+        "description": "出生日期2010 0907 HRT:2025 0324\n跨过晨昏线，便是永夜 | Cloudflare 八级钳工\n不会回关 只关注朋友 可以私聊询问\n被我屏蔽就是因为你发了我讨厌的内容",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chiyu.rip",
+                "end": 23,
+                "expanded_url": "http://chiyu.rip",
+                "start": 0,
+                "url": "https://t.co/DgTHf1NI95"
+              }
+            ]
+          }
+        },
+        "id": "1904873292366036992",
+        "is_identity_verified": true,
+        "location": "遗书→",
+        "most_recent_tweet_id": "2125140408946823205",
+        "name": "池鱼鱼🍥",
+        "pinned_tweet_id": "2041875597081948669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904873292366036992/1758340055",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116031970031595520/BwCqoIMo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5162,
+          "following_count": 1294,
+          "like_count": 9583,
+          "listed_count": 5,
+          "media_count": 994,
+          "tweet_count": 2292
+        },
+        "url": "https://t.co/DgTHf1NI95",
+        "username": "Chiyuyu520",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

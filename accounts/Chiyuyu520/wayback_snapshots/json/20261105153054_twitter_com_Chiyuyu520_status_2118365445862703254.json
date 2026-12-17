@@ -1,0 +1,423 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118365161119793152",
+        "3_2118365161107173377"
+      ]
+    },
+    "author_id": "1904873292366036992",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2118365445862703254",
+    "created_at": "2026-11-05T15:30:54.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T16:30:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118365445862703254"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/kViMrkPqZD",
+          "end": 35,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2118365445862703254/video/1",
+          "media_key": "13_2118365161119793152",
+          "start": 12,
+          "url": "https://t.co/kViMrkPqZD"
+        },
+        {
+          "display_url": "pic.x.com/kViMrkPqZD",
+          "end": 35,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2118365445862703254/video/1",
+          "media_key": "3_2118365161107173377",
+          "start": 12,
+          "url": "https://t.co/kViMrkPqZD"
+        },
+        {
+          "display_url": "x.com/chiyuyu520/sta…",
+          "end": 59,
+          "expanded_url": "https://twitter.com/chiyuyu520/status/2118359881979961694",
+          "start": 36,
+          "url": "https://t.co/s3AHoS6Imq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118365445862703254",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2118365161119793152"
+      },
+      {
+        "media_key": "3_2118365161107173377"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118359881979961694",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "周年纪念日海底捞还唱歌 https://t.co/kViMrkPqZD https://t.co/s3AHoS6Imq"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 24686,
+        "height": 1080,
+        "media_key": "13_2118365161119793152",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118365161119793152/img/rmFlXo7IR6P5G4hA.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118365161119793152/vid/avc1/1920x1080/e61AtwgRdiPl4PA5.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118365161119793152/vid/avc1/480x270/frsMB7Lnp7Jif_2Q.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118365161119793152/vid/avc1/640x360/Qz2aniU9wGNNQ_8e.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118365161119793152/vid/avc1/1280x720/mSpNQCkiX2lW_92n.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118365161119793152/pl/NJEg41vRLSErzlbY.m3u8"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2118365161107173377",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXx4_RbMAEdFl5.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2118359862145134592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXtEjGbMAARXxx.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118359862287745024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXtEjobQAAVMga.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118359862975606784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXtEmMbMAA9sGm.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118365161119793152",
+            "3_2118365161107173377"
+          ]
+        },
+        "author_id": "1904873292366036992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2118365445862703254",
+        "created_at": "2026-11-05T15:30:54.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T16:30:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118365445862703254"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kViMrkPqZD",
+              "end": 35,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2118365445862703254/video/1",
+              "media_key": "13_2118365161119793152",
+              "start": 12,
+              "url": "https://t.co/kViMrkPqZD"
+            },
+            {
+              "display_url": "pic.x.com/kViMrkPqZD",
+              "end": 35,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2118365445862703254/video/1",
+              "media_key": "3_2118365161107173377",
+              "start": 12,
+              "url": "https://t.co/kViMrkPqZD"
+            },
+            {
+              "display_url": "x.com/chiyuyu520/sta…",
+              "end": 59,
+              "expanded_url": "https://twitter.com/chiyuyu520/status/2118359881979961694",
+              "start": 36,
+              "url": "https://t.co/s3AHoS6Imq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118365445862703254",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118365161119793152"
+          },
+          {
+            "media_key": "3_2118365161107173377"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118359881979961694",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "周年纪念日海底捞还唱歌 https://t.co/kViMrkPqZD https://t.co/s3AHoS6Imq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118359862145134592",
+            "3_2118359862287745024",
+            "3_2118359862975606784"
+          ]
+        },
+        "author_id": "1904873292366036992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118359881979961694",
+        "created_at": "2026-11-05T15:08:47.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T16:08:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118359881979961694"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HmCKZqJ5Qn",
+              "end": 31,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2118359881979961694/photo/1",
+              "media_key": "3_2118359862145134592",
+              "start": 8,
+              "url": "https://t.co/HmCKZqJ5Qn"
+            },
+            {
+              "display_url": "pic.x.com/HmCKZqJ5Qn",
+              "end": 31,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2118359881979961694/photo/1",
+              "media_key": "3_2118359862287745024",
+              "start": 8,
+              "url": "https://t.co/HmCKZqJ5Qn"
+            },
+            {
+              "display_url": "pic.x.com/HmCKZqJ5Qn",
+              "end": 31,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2118359881979961694/photo/1",
+              "media_key": "3_2118359862975606784",
+              "start": 8,
+              "url": "https://t.co/HmCKZqJ5Qn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118359881979961694",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118359862145134592"
+          },
+          {
+            "media_key": "3_2118359862287745024"
+          },
+          {
+            "media_key": "3_2118359862975606784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 70,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我们的一周年～ https://t.co/HmCKZqJ5Qn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-26T12:29:26.000Z",
+        "description": "出生日期2010 0907 HRT:2025 0324\n跨过晨昏线，便是永夜 | Cloudflare 八级钳工\n不会回关 只关注朋友 可以私聊询问\n被我屏蔽就是因为你发了我讨厌的内容",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chiyu.rip",
+                "end": 23,
+                "expanded_url": "http://chiyu.rip",
+                "start": 0,
+                "url": "https://t.co/DgTHf1NI95"
+              }
+            ]
+          }
+        },
+        "id": "1904873292366036992",
+        "is_identity_verified": true,
+        "location": "遗书→",
+        "most_recent_tweet_id": "2118365445862703254",
+        "name": "池鱼鱼🍥",
+        "pinned_tweet_id": "2041875597081948669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904873292366036992/1758340055",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116031970031595520/BwCqoIMo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5149,
+          "following_count": 1300,
+          "like_count": 9384,
+          "listed_count": 5,
+          "media_count": 942,
+          "tweet_count": 2228
+        },
+        "url": "https://t.co/DgTHf1NI95",
+        "username": "Chiyuyu520",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120234530229596160",
+        "3_2120234530238033921",
+        "3_2120234530984665088",
+        "3_2120234530980421632"
+      ]
+    },
+    "author_id": "1904873292366036992",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2120234543194239352",
+    "created_at": "2026-11-10T19:18:01.000Z",
+    "display_text_range": [
+      0,
+      125
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T20:18:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120234543194239352"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/CpqXDp5swV",
+          "end": 149,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2120234543194239352/photo/1",
+          "media_key": "3_2120234530229596160",
+          "start": 126,
+          "url": "https://t.co/CpqXDp5swV"
+        },
+        {
+          "display_url": "pic.x.com/CpqXDp5swV",
+          "end": 149,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2120234543194239352/photo/1",
+          "media_key": "3_2120234530238033921",
+          "start": 126,
+          "url": "https://t.co/CpqXDp5swV"
+        },
+        {
+          "display_url": "pic.x.com/CpqXDp5swV",
+          "end": 149,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2120234543194239352/photo/1",
+          "media_key": "3_2120234530984665088",
+          "start": 126,
+          "url": "https://t.co/CpqXDp5swV"
+        },
+        {
+          "display_url": "pic.x.com/CpqXDp5swV",
+          "end": 149,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2120234543194239352/photo/1",
+          "media_key": "3_2120234530980421632",
+          "start": 126,
+          "url": "https://t.co/CpqXDp5swV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120234543194239352",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120234530229596160"
+      },
+      {
+        "media_key": "3_2120234530238033921"
+      },
+      {
+        "media_key": "3_2120234530984665088"
+      },
+      {
+        "media_key": "3_2120234530980421632"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "最近看了大麦哥的播客，我终于明白，或许有时候放手并不是一种失去，甚至或许放手我们才会遇到那个真正同频的人，不需要妥协，不需要迁就，我们都能够在做自己的过程中，彼此相爱，共同成长。\n\n以前我很讨厌听到“我们不合适”这句话。\n总觉得它像一个很敷衍的借口。\n\n既然喜欢，为什么不能磨合？既然舍不得，为什么不能再努力一点？两个人既然彼此相爱，为什么不能继续在一起？\n\n曾经很相信一句话：只要两个人足够爱，就没有解决不了的问题。\n\n后来我才知道，有些问题确实能解决，但解决它需要一个人长期违背自己。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "最近看了大麦哥的播客，我终于明白，或许有时候放手并不是一种失去，甚至或许放手我们才会遇到那个真正同频的人，不需要妥协，不需要迁就，我们都能够在做自己的过程中，彼此相爱，共同成长。\n\n以前我很讨厌听到“我们不合适”这句话。\n总觉得它像一个很敷衍的借口。 https://t.co/CpqXDp5swV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120234530229596160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyWEl7aMAAnLt5.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120234530238033921",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyWEl9a8AE61ne.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120234530984665088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyWEovboAAhvPJ.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120234530980421632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyWEoua4AAfe1T.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120234530229596160",
+            "3_2120234530238033921",
+            "3_2120234530984665088",
+            "3_2120234530980421632"
+          ]
+        },
+        "author_id": "1904873292366036992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120234543194239352",
+        "created_at": "2026-11-10T19:18:01.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T20:18:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120234543194239352"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CpqXDp5swV",
+              "end": 149,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2120234543194239352/photo/1",
+              "media_key": "3_2120234530229596160",
+              "start": 126,
+              "url": "https://t.co/CpqXDp5swV"
+            },
+            {
+              "display_url": "pic.x.com/CpqXDp5swV",
+              "end": 149,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2120234543194239352/photo/1",
+              "media_key": "3_2120234530238033921",
+              "start": 126,
+              "url": "https://t.co/CpqXDp5swV"
+            },
+            {
+              "display_url": "pic.x.com/CpqXDp5swV",
+              "end": 149,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2120234543194239352/photo/1",
+              "media_key": "3_2120234530984665088",
+              "start": 126,
+              "url": "https://t.co/CpqXDp5swV"
+            },
+            {
+              "display_url": "pic.x.com/CpqXDp5swV",
+              "end": 149,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2120234543194239352/photo/1",
+              "media_key": "3_2120234530980421632",
+              "start": 126,
+              "url": "https://t.co/CpqXDp5swV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120234543194239352",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120234530229596160"
+          },
+          {
+            "media_key": "3_2120234530238033921"
+          },
+          {
+            "media_key": "3_2120234530984665088"
+          },
+          {
+            "media_key": "3_2120234530980421632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "最近看了大麦哥的播客，我终于明白，或许有时候放手并不是一种失去，甚至或许放手我们才会遇到那个真正同频的人，不需要妥协，不需要迁就，我们都能够在做自己的过程中，彼此相爱，共同成长。\n\n以前我很讨厌听到“我们不合适”这句话。\n总觉得它像一个很敷衍的借口。\n\n既然喜欢，为什么不能磨合？既然舍不得，为什么不能再努力一点？两个人既然彼此相爱，为什么不能继续在一起？\n\n曾经很相信一句话：只要两个人足够爱，就没有解决不了的问题。\n\n后来我才知道，有些问题确实能解决，但解决它需要一个人长期违背自己。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "最近看了大麦哥的播客，我终于明白，或许有时候放手并不是一种失去，甚至或许放手我们才会遇到那个真正同频的人，不需要妥协，不需要迁就，我们都能够在做自己的过程中，彼此相爱，共同成长。\n\n以前我很讨厌听到“我们不合适”这句话。\n总觉得它像一个很敷衍的借口。 https://t.co/CpqXDp5swV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-26T12:29:26.000Z",
+        "description": "出生日期2010 0907 HRT:2025 0324\n跨过晨昏线，便是永夜 | Cloudflare 八级钳工\n不会回关 只关注朋友 可以私聊询问\n被我屏蔽就是因为你发了我讨厌的内容",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chiyu.rip",
+                "end": 23,
+                "expanded_url": "http://chiyu.rip",
+                "start": 0,
+                "url": "https://t.co/DgTHf1NI95"
+              }
+            ]
+          }
+        },
+        "id": "1904873292366036992",
+        "is_identity_verified": true,
+        "location": "遗书→",
+        "most_recent_tweet_id": "2120234543194239352",
+        "name": "池鱼鱼🍥",
+        "pinned_tweet_id": "2041875597081948669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904873292366036992/1758340055",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116031970031595520/BwCqoIMo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5153,
+          "following_count": 1299,
+          "like_count": 9430,
+          "listed_count": 5,
+          "media_count": 958,
+          "tweet_count": 2247
+        },
+        "url": "https://t.co/DgTHf1NI95",
+        "username": "Chiyuyu520",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

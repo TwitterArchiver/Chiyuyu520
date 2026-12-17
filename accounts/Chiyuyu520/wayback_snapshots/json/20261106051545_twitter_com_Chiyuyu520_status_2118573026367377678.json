@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904873292366036992",
+    "conversation_id": "2118573026367377678",
+    "created_at": "2026-11-06T05:15:45.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T06:13:50.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118572544030830780",
+      "2118573026367377678"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/nosafeai/statu…",
+          "end": 57,
+          "expanded_url": "https://twitter.com/nosafeai/status/2118534462141268469",
+          "start": 34,
+          "url": "https://t.co/1T4oVbvk9o"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118573026367377678",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118534462141268469",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "朋友开的中转站 有无限制模型 （\n可以让无限制的大肥鱼发色色的东西 https://t.co/1T4oVbvk9o"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10000,
+        "height": 1080,
+        "media_key": "13_2118534299028979712",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118534299028979712/img/p6KfNstwwsKsKmvy.jpg",
+        "public_metrics": {
+          "view_count": 22
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118534299028979712/vid/avc1/540x540/YjCxCZ-Vt78qWeZA.mp4"
+          },
+          {
+            "bit_rate": 8768000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118534299028979712/vid/avc1/1080x1080/Ib8eSZ9NHKlMPe3w.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118534299028979712/pl/F5K6_qZfE5xX8-aj.m3u8"
+          },
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118534299028979712/vid/avc1/320x320/J6P2DbYhwcqo8VTL.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118534299028979712/vid/avc1/720x720/AKLg6Jcld9TG-IrF.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904873292366036992",
+        "conversation_id": "2118572544030830780",
+        "created_at": "2026-11-06T05:13:50.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T06:13:50.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118572544030830780",
+          "2118573026367377678"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nosafeai/statu…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/nosafeai/status/2118534462141268469",
+              "start": 17,
+              "url": "https://t.co/1T4oVbvk9o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118572544030830780",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118534462141268469",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "朋友开的中转站 有无限制模型 （ https://t.co/1T4oVbvk9o"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904873292366036992",
+        "conversation_id": "2118573026367377678",
+        "created_at": "2026-11-06T05:15:45.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T06:13:50.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118572544030830780",
+          "2118573026367377678"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nosafeai/statu…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/nosafeai/status/2118534462141268469",
+              "start": 34,
+              "url": "https://t.co/1T4oVbvk9o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118573026367377678",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118534462141268469",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "朋友开的中转站 有无限制模型 （\n可以让无限制的大肥鱼发色色的东西 https://t.co/1T4oVbvk9o"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118534299028979712"
+          ]
+        },
+        "author_id": "2118227511138238464",
+        "conversation_id": "2118534462141268469",
+        "created_at": "2026-11-06T02:42:30.000Z",
+        "display_text_range": [
+          0,
+          267
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T03:42:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118534462141268469"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oRWiyKJnzB",
+              "end": 291,
+              "expanded_url": "https://x.com/NoSafeAI/status/2118534462141268469/video/1",
+              "media_key": "13_2118534299028979712",
+              "start": 268,
+              "url": "https://t.co/oRWiyKJnzB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118534462141268469",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2118534299028979712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "nosafe.ai",
+                "end": 287,
+                "expanded_url": "http://nosafe.ai",
+                "start": 264,
+                "url": "https://t.co/gPDNCyUAWD"
+              }
+            ]
+          },
+          "text": "We're bringing unrestricted models to security work.\n\nNo refusals mid-pentest: GLM-5.3 Uncensored, GLM-5.3 Flash Uncensored, DeepSeek V4.1 Flash Uncensored & Abliterated.\n\nAlso: Claude Opus 5.5 as low as $6.67, GPT-5.5 as low as $1.00 /1M output tokens.\n\nTry now: https://t.co/gPDNCyUAWD"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 41,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "We're bringing unrestricted models to security work.\n\nNo refusals mid-pentest: GLM-5.3 Uncensored, GLM-5.3 Flash Uncensored, DeepSeek V4.1 Flash Uncensored &amp; Abliterated.\n\nAlso: Claude Opus 5.5 as low as $6.67, GPT-5.5 as low as $1.00 /1M output tokens.\n\nTry now: https://t.co/oRWiyKJnzB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-26T12:29:26.000Z",
+        "description": "出生日期2010 0907 HRT:2025 0324\n跨过晨昏线，便是永夜 | Cloudflare 八级钳工\n不会回关 只关注朋友 可以私聊询问\n被我屏蔽就是因为你发了我讨厌的内容",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chiyu.rip",
+                "end": 23,
+                "expanded_url": "http://chiyu.rip",
+                "start": 0,
+                "url": "https://t.co/DgTHf1NI95"
+              }
+            ]
+          }
+        },
+        "id": "1904873292366036992",
+        "is_identity_verified": true,
+        "location": "遗书→",
+        "most_recent_tweet_id": "2118573026367377678",
+        "name": "池鱼鱼🍥",
+        "pinned_tweet_id": "2041875597081948669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904873292366036992/1758340055",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116031970031595520/BwCqoIMo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5150,
+          "following_count": 1299,
+          "like_count": 9394,
+          "listed_count": 5,
+          "media_count": 945,
+          "tweet_count": 2233
+        },
+        "url": "https://t.co/DgTHf1NI95",
+        "username": "Chiyuyu520",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-05T06:24:31.000Z",
+        "description": "One API key, one balance. Access affordable cybersecurity, unrestricted, and general AI models from multiple providers for individuals, businesses, and agencies",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "nosafe.ai",
+                "end": 23,
+                "expanded_url": "http://nosafe.ai",
+                "start": 0,
+                "url": "https://t.co/gPDNCyUAWD"
+              }
+            ]
+          }
+        },
+        "id": "2118227511138238464",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118534462141268469",
+        "name": "NoSafe AI",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2118227511138238464/1793875674",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118241296792137728/t6N6lz2l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 0,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 1
+        },
+        "url": "https://t.co/gPDNCyUAWD",
+        "username": "NoSafeAI",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131819544545247232",
+        "3_2131819544553607168",
+        "3_2131819544557867008"
+      ]
+    },
+    "author_id": "1904873292366036992",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2132143509930909828",
+    "created_at": "2026-12-13T16:00:00.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T17:00:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132143509930909828"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/DyIjkVrQds",
+          "end": 40,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2132143509930909828/photo/1",
+          "media_key": "3_2131819544545247232",
+          "start": 17,
+          "url": "https://t.co/DyIjkVrQds"
+        },
+        {
+          "display_url": "pic.x.com/DyIjkVrQds",
+          "end": 40,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2132143509930909828/photo/2",
+          "media_key": "3_2131819544553607168",
+          "start": 17,
+          "url": "https://t.co/DyIjkVrQds"
+        },
+        {
+          "display_url": "pic.x.com/DyIjkVrQds",
+          "end": 40,
+          "expanded_url": "https://x.com/Chiyuyu520/status/2132143509930909828/photo/3",
+          "media_key": "3_2131819544557867008",
+          "start": 17,
+          "url": "https://t.co/DyIjkVrQds"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132143509930909828",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2131819544545247232"
+      },
+      {
+        "media_key": "3_2131819544553607168"
+      },
+      {
+        "media_key": "3_2131819544557867008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "406 实付 253\n还送饮品😋 https://t.co/DyIjkVrQds"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2131819544545247232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZW-lLXawAAeIyw.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2131819544553607168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZW-lLZaUAAR5sE.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2131819544557867008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZW-lLabUAAwlFk.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131819544545247232",
+            "3_2131819544553607168",
+            "3_2131819544557867008"
+          ]
+        },
+        "author_id": "1904873292366036992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2132143509930909828",
+        "created_at": "2026-12-13T16:00:00.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T17:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132143509930909828"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DyIjkVrQds",
+              "end": 40,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2132143509930909828/photo/1",
+              "media_key": "3_2131819544545247232",
+              "start": 17,
+              "url": "https://t.co/DyIjkVrQds"
+            },
+            {
+              "display_url": "pic.x.com/DyIjkVrQds",
+              "end": 40,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2132143509930909828/photo/2",
+              "media_key": "3_2131819544553607168",
+              "start": 17,
+              "url": "https://t.co/DyIjkVrQds"
+            },
+            {
+              "display_url": "pic.x.com/DyIjkVrQds",
+              "end": 40,
+              "expanded_url": "https://x.com/Chiyuyu520/status/2132143509930909828/photo/3",
+              "media_key": "3_2131819544557867008",
+              "start": 17,
+              "url": "https://t.co/DyIjkVrQds"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132143509930909828",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131819544545247232"
+          },
+          {
+            "media_key": "3_2131819544553607168"
+          },
+          {
+            "media_key": "3_2131819544557867008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "406 实付 253\n还送饮品😋 https://t.co/DyIjkVrQds"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-03-26T12:29:26.000Z",
+        "description": "出生日期2010 0907 HRT:2025 0324\n跨过晨昏线，便是永夜 | Cloudflare 八级钳工\n不会回关 只关注朋友 可以私聊询问\n被我屏蔽就是因为你发了我讨厌的内容",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chiyu.rip",
+                "end": 23,
+                "expanded_url": "http://chiyu.rip",
+                "start": 0,
+                "url": "https://t.co/DgTHf1Najx"
+              }
+            ]
+          }
+        },
+        "id": "1904873292366036992",
+        "is_identity_verified": true,
+        "location": "遗书→",
+        "most_recent_tweet_id": "2132143509930909828",
+        "name": "池鱼鱼🍥",
+        "pinned_tweet_id": "2131781129732837711",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904873292366036992/1797044692",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132029582794776576/4_xVtBBT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5164,
+          "following_count": 1283,
+          "like_count": 9712,
+          "listed_count": 4,
+          "media_count": 1035,
+          "tweet_count": 2340
+        },
+        "url": "https://t.co/DgTHf1Najx",
+        "username": "Chiyuyu520",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
